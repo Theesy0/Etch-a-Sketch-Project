@@ -8,9 +8,8 @@
 }
 
 .grid {
+    flex-grow: 1;
     border: solid 1px ;
-    width: 40px;
-    height: 40px;
     margin: 0;
     box-sizing: border-box;
 }
